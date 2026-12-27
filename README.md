@@ -18,6 +18,12 @@
 
 在线目录：[catalog.json](https://github.com/rixi-zs/vovoBox-Plugins/releases/download/plugin-catalog-v1/catalog.json) 与 [catalog.sig](https://github.com/rixi-zs/vovoBox-Plugins/releases/download/plugin-catalog-v1/catalog.sig)，首次发布修订号 r2，需由启动器验证发布者签名，勿自行修改清单。主插件 1.7.7 的原 DLL、配置、ZIP 和校验文件不变。
 
+## 启动器渠道切换说明
+
+启动器源码端新增的官服与 B 服渠道切换缓存和界面优化属于启动器维护，尚未随新安装包发布，不更改主插件二进制、配置模板或插件版本。本仓库主插件仍为 **1.7.7**，原 DLL、ZIP、校验文件及 r2 在线签名目录均保持不变；已有同版插件无需重复替换。
+
+后续启动器版本以[程序分发仓库](https://github.com/rixi-zs/vovoBox-Updates)的实际发行记录为准。
+
 ## 手动安装
 
 退出游戏，将 ZIP 内的 `Plugins/主插件` 文件夹放到启动器的 `Plugins` 下；启用目录切换时，放到当前选择的插件目录。DLL 名称为 `YsFpsUnlock.dll`，配置为同目录 `config.ini`。已有配置先备份并按需合并，不要直接覆盖个人设置。无需自动安装或启用插件。
