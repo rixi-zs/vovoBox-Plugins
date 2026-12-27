@@ -12,7 +12,13 @@
 - 请搭配启动器 1.1.5：注入器已修复线程退出时 TLS 原状态未恢复的问题，超时后不会在同一进程二次加载。
 - 修复逻辑在本机完成手动映射验证，并经用户确认普通解帧可用；完整游戏内功能验收未执行。
 
-## 安装
+## 启动器内安装
+
+[vovoBox 1.1.7](https://github.com/rixi-zs/vovoBox-Updates/releases/tag/desktop-test-v1.1.7) 起可在插件管理点击“获取插件”，直接选择、下载和安装。更新保留已有 config.ini，新装不自动启用；支持取消、失败回滚和中断恢复。游戏运行时只下载，退出后再安装。
+
+在线目录：[catalog.json](https://github.com/rixi-zs/vovoBox-Plugins/releases/download/plugin-catalog-v1/catalog.json) 与 [catalog.sig](https://github.com/rixi-zs/vovoBox-Plugins/releases/download/plugin-catalog-v1/catalog.sig)，首次发布修订号 r2，需由启动器验证发布者签名，勿自行修改清单。主插件 1.7.7 的原 DLL、配置、ZIP 和校验文件不变。
+
+## 手动安装
 
 退出游戏，将 ZIP 内的 `Plugins/主插件` 文件夹放到启动器的 `Plugins` 下；启用目录切换时，放到当前选择的插件目录。DLL 名称为 `YsFpsUnlock.dll`，配置为同目录 `config.ini`。已有配置先备份并按需合并，不要直接覆盖个人设置。无需自动安装或启用插件。
 
