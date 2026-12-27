@@ -18,11 +18,11 @@
 
 在线目录：[catalog.json](https://github.com/rixi-zs/vovoBox-Plugins/releases/download/plugin-catalog-v1/catalog.json) 与 [catalog.sig](https://github.com/rixi-zs/vovoBox-Plugins/releases/download/plugin-catalog-v1/catalog.sig)，首次发布修订号 r2，需由启动器验证发布者签名，勿自行修改清单。主插件 1.7.7 的原 DLL、配置、ZIP 和校验文件不变。
 
-## 启动器渠道切换说明
+## 启动器 1.1.9 说明
 
-[vovoBox 1.1.8](https://github.com/rixi-zs/vovoBox-Updates/releases/tag/desktop-test-v1.1.8) 已发布官服与 B 服渠道切换缓存和界面优化；这些改动属于启动器维护，不更改主插件二进制、配置模板或插件版本。本仓库主插件仍为 **1.7.7**，原 DLL、ZIP、校验文件及 r2 在线签名目录均保持不变；已有同版插件无需重复替换。
+[vovoBox 1.1.9](https://github.com/rixi-zs/vovoBox-Updates/releases/tag/desktop-test-v1.1.9) 汇总启动超时与重试、安装后启动交接、数字输入与横排箭头、注入方式局部刷新，以及国服／国际服差异快切。快切不等于完整资源校验，详见[程序分发说明](https://github.com/rixi-zs/vovoBox-Updates)。
 
-后续启动器版本以[程序分发仓库](https://github.com/rixi-zs/vovoBox-Updates)的实际发行记录为准。
+以上属于启动器更新，不更改主插件二进制、配置模板、启用规则或插件版本。本仓库主插件仍为 **1.7.7**，原 DLL、ZIP、校验文件及 r2 在线签名目录保持不变，已有同版插件无需重复替换。
 
 ## 手动安装
 
