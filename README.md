@@ -28,6 +28,10 @@
 
 [下载启动器 1.3.0](https://github.com/rixi-zs/vovoBox-Updates/releases/tag/desktop-test-v1.3.0)。本次更新祈愿分析、界面过渡与启动加载页，不修改主插件。继续使用 1.7.7，原 DLL、配置模板、ZIP、校验文件与在线目录保持不变，无需重复替换已有同版插件。
 
+## 启动器 1.3.1
+
+[下载启动器 1.3.1](https://github.com/rixi-zs/vovoBox-Updates/releases/tag/desktop-test-v1.3.1)。本次放大悬浮窗、调整默认快捷键为「· / ~」、增加展开收起动效并修复设置开关显示。已有自定义快捷键保留。主插件继续使用 **1.7.7**，原 DLL、配置模板、ZIP、校验文件及签名目录不变，无需重复替换。完整游戏内验收未执行。
+
 ## 手动安装
 
 退出游戏，将 ZIP 内的 `Plugins/主插件` 文件夹放到启动器的 `Plugins` 下；启用目录切换时，放到当前选择的插件目录。DLL 名称为 `YsFpsUnlock.dll`，配置为同目录 `config.ini`。已有配置先备份并按需合并，不要直接覆盖个人设置。无需自动安装或启用插件。
